@@ -26,3 +26,15 @@ Git lets me save a history of changes instead of only keeping my most recent fil
 
 ### 3. Another file to ignore 
 I would add '*.lnk'm to ignore Windows shortcuts that I used to open my lab files. The shortcuts point to locations on my computer and wouldn't help someone if they were using my repository. 
+
+
+## ISM2411 Lab 13 — First DataFrame — Retail Sales Explorer
+
+AJ DiNorcia
+
+Run from the `ism2411` repository folder:
+
+```powershell
+cd week13
+py -3.14 explore.py
+```
