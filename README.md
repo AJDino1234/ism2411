@@ -43,4 +43,4 @@ py -3.14 explore.py
 ## Lab 14 - Clean a Messy Sales CSV
 AJ DiNorcia 
 From the repository root, run 'python "./week 14/clean/py"'. 
-The script reads 'messy_sales.csv' and saves 'clean_sales.csv' in the 'week 14/data'
+The script reads messy_sales.csv and saves clean_sales.csv in the week 14/data
