@@ -44,3 +44,8 @@ py -3.14 explore.py
 AJ DiNorcia 
 From the repository root, run 'python "./week 14/clean/py"'. 
 The script reads messy_sales.csv and saves clean_sales.csv in the week 14/data
+
+## Lab 15 Aggregate & Chart (Capstone Warm-up)
+AJ DiNorcia 
+From the repository root, run 'python "./week 15/aggregate.py"'. 
+The script reads clean_sales.csv and saves four sales charts in week15/charts
